@@ -16,9 +16,8 @@ Atualmente, dedico meu tempo à pesquisa, arquitetura e desenvolvimento de labor
 * **Gerência de Configuração:** Ansible (desenvolvimento de Roles modulares, inventários dinâmicos via Python, manipulação de fatos do sistema e tratamento de erros).
 
 ### 📁 Projetos em Destaque
-
 * **[kvm-cloudinit-automation](https://github.com/matheusmcaguiar/kvm-cloudinit-automation):** Solução completa de Infraestrutura como Código (IaC) local para provisionamento automatizado e efêmero de laboratórios virtuais utilizando Bash e Cloud-init.
-* **ansible-docker-swarm-cluster (Em progresso):** Automação modular com Ansible para implantação de um ecossistema completo de microsserviços, registro privado e stack de monitoramento em cima da infraestrutura do Projeto 1.
+* **[ansible-docker-swarm-cluster](https://github.com/matheusmcaguiar/ansible-docker-swarm-cluster) [em andamento]:** Automação modular com Ansible para implantação de um ecossistema completo de microsserviços, registro privado e stack de monitoramento em cima da infraestrutura do projeto kvm-cloudinit-automation.
 
 ### 🌐 Idiomas
 - **Português:** Nativo.
