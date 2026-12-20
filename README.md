@@ -17,14 +17,15 @@ Atualmente, dedico meu tempo à pesquisa, arquitetura e desenvolvimento de labor
 
 ### 🛠️ Stack Tecnológica & Competências
 
-* **Sistemas Operacionais & Segurança:** Administração Avançada de Linux (RHEL, Debian), Hardening de SO, Shell Scripting Avançado (Bash) e gerenciamento seguro de credenciais em memória (SecOps).
+* **Sistemas Operacionais & Segurança:** Administração Avançada de Linux (RHEL, Debian), Shell Scripting Avançado (Bash), OS Hardening, Fail2ban, `dnf-automatic`, SELinux e gerenciamento seguro de credenciais em memória (SecOps).
 * **Virtualização & Provedores:** KVM/Libvirt, Cloud-init, criação de templates eficientes (`virt-sysprep`) e gerenciamento de storage via Linked Clones (QCOW2).
-* **Containers & Orquestração:** Docker, Docker Compose, Docker Swarm local (arquitetura de clusters multi-node com gerência de tokens nativa) e Registries privados locais.
+* **Containers & Orquestração:** Docker, Docker Compose, Docker Swarm local (arquitetura de clusters multi-node com gerência de tokens nativa), Registries privados locais, Nginx (proxy reverso) e Redis.
 * **Gerência de Configuração:** Ansible (desenvolvimento de Roles modulares, inventários dinâmicos via Python, manipulação de fatos do sistema e tratamento de erros).
+* **Observabilidade & Versionamento:** Monitoramento de infraestrutura e containers com Prometheus, Grafana e Node Exporter (`dns_sd_configs`), além de Git e Git Submodules.
 
 ### 📁 Projetos em Destaque
 * **[kvm-cloudinit-automation](https://github.com/matheusmcaguiar/kvm-cloudinit-automation):** Solução completa de Infraestrutura como Código (IaC) local para provisionamento automatizado e efêmero de laboratórios virtuais utilizando Bash e Cloud-init.
-* **[ansible-docker-swarm-cluster](https://github.com/matheusmcaguiar/ansible-docker-swarm-cluster):** Automação modular com Ansible para implantação de um ecossistema completo de microsserviços, registro privado e stack de monitoramento em cima da infraestrutura do projeto `kvm-cloudinit-automation`.
+* **[ansible-docker-swarm-cluster](https://github.com/matheusmcaguiar/ansible-docker-swarm-cluster):** Automação modular com Ansible para implantação de um ecossistema completo de microsserviços, registro privado, security hardening, proxy reverso e stack de monitoramento em cima da infraestrutura do projeto `kvm-cloudinit-automation`.
 
 ### 🌐 Idiomas
 * **Português:** Nativo.
@@ -48,14 +49,16 @@ Currently, I dedicate my time to researching, architecting, and developing indep
 
 ### 🛠️ Tech Stack & Core Competencies
 
-* **Operating Systems & Security:** Advanced Linux Administration (RHEL, Debian), OS Hardening, Advanced Shell Scripting (Bash), and secure in-memory credential management (SecOps).
+* **Operating Systems & Security:** Advanced Linux Administration (RHEL, Debian), Advanced Shell Scripting (Bash), OS Hardening, Fail2ban, `dnf-automatic`, SELinux and secure in-memory credential management (SecOps).
 * **Virtualization & Providers:** KVM/Libvirt, Cloud-init, efficient template creation (`virt-sysprep`), and storage optimization via Linked Clones (QCOW2).
-* **Containers & Orchestration:** Docker, Docker Compose, local Docker Swarm (multi-node cluster architecture with native token management), and local private Registries.
+* **Containers & Orchestration:** Docker, Docker Compose, local Docker Swarm (multi-node cluster architecture with native token management), local private Registries, Nginx (reverse proxy) and Redis.
 * **Configuration Management:** Ansible (modular Role development, dynamic Python inventories, system facts manipulation, and error handling).
+* **Observability & Version Control:** Infrastructure and container monitoring with Prometheus, Grafana, and Node Exporter (`dns_sd_configs`), plus Git and Git Submodules.
+
 
 ### 📁 Featured Projects
 * **[kvm-cloudinit-automation](https://github.com/matheusmcaguiar/kvm-cloudinit-automation):** Complete local Infrastructure as Code (IaC) solution for automated and ephemeral virtual lab provisioning using Bash and Cloud-init.
-* **[ansible-docker-swarm-cluster](https://github.com/matheusmcaguiar/ansible-docker-swarm-cluster):** Modular Ansible automation for deploying a complete ecosystem of microservices, a private registry, and a monitoring stack on top of the `kvm-cloudinit-automation` infrastructure.
+* **[ansible-docker-swarm-cluster](https://github.com/matheusmcaguiar/ansible-docker-swarm-cluster):** Modular Ansible automation for deploying a complete ecosystem of microservices, a private registry, security hardening, reverse proxy and a monitoring stack on top of the `kvm-cloudinit-automation` infrastructure.
 
 ### 🌐 Languages
 * **Portuguese:** Native.
